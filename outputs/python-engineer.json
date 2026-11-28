@@ -1,0 +1,16 @@
+{
+  "is_job_post": true,
+  "job_title": "Python engineer",
+  "company": "Acme",
+  "location": "Lahore",
+  "employment_type": "full-time",
+  "remote": null,
+  "salary_min": 250000,
+  "salary_max": 350000,
+  "salary_currency": "PKR",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL"
+  ]
+}

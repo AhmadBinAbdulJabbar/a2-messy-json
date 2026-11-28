@@ -1,0 +1,15 @@
+{
+  "is_job_post": true,
+  "job_title": "Contract data analyst",
+  "company": "Cedar Labs",
+  "location": "Karachi",
+  "employment_type": "contract",
+  "remote": null,
+  "salary_min": 40,
+  "salary_max": 55,
+  "salary_currency": "USD",
+  "skills": [
+    "SQL",
+    "Excel"
+  ]
+}

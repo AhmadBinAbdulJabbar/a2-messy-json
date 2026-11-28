@@ -1,0 +1,14 @@
+{
+  "is_job_post": true,
+  "job_title": "Summer software engineering internship",
+  "company": "Northstar",
+  "location": "Toronto",
+  "employment_type": "internship",
+  "remote": null,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_currency": null,
+  "skills": [
+    "JavaScript"
+  ]
+}

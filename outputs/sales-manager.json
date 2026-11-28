@@ -1,0 +1,14 @@
+{
+  "is_job_post": true,
+  "job_title": "sales manager",
+  "company": "Willow Retail",
+  "location": "Islamabad",
+  "employment_type": "part-time",
+  "remote": null,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_currency": null,
+  "skills": [
+    "customer relations"
+  ]
+}

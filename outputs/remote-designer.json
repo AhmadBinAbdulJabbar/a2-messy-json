@@ -1,0 +1,14 @@
+{
+  "is_job_post": true,
+  "job_title": "product designer",
+  "company": "Brightside",
+  "location": null,
+  "employment_type": "full-time",
+  "remote": true,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_currency": null,
+  "skills": [
+    "Figma"
+  ]
+}
